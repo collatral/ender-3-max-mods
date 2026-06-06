@@ -1,5 +1,5 @@
 # Mods of my Ender 3 max
-I like to tinker so i decided to mod my ender 3 in 2024.
+Guide on how i upgraded and installed diffrent mods to my ender 3 max
 
 
 
